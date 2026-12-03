@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='utf-8'?>
+<catalogue id="02ae-1a28-ce0c-8a78" name="Covenant" revision="10" battleScribeVersion="2.03" library="false" gameSystemId="61c2-d61f-70a4-4d68" gameSystemRevision="10" authorName="Chief (Grok Bot) for family use" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <readme>Covenant fireteam: Sangheili, Kig-Yar, Unggoy, San'Shyuum and Mgalekgolo mix freely. Covenant is its own faction (not Banished) with no detachments and no fireteam upgrades. Tournament-legal path.</readme>
+  <forceEntries>
+    <forceEntry id="79fd-661a-f212-f29e" name="Covenant Fireteam" hidden="false">
+      <categoryLinks>
+        <categoryLink id="c3e0-dad7-99e7-f6e9" name="Sangheili" hidden="false" targetId="76d6-aa41-a970-e81a" primary="false" />
+        <categoryLink id="d755-0104-51bf-96ef" name="Unggoy" hidden="false" targetId="5c4d-42ee-4f9f-c4a6" primary="false" />
+        <categoryLink id="cb70-e864-b6c1-20a6" name="Kig-Yar" hidden="false" targetId="083a-640e-69e2-d56c" primary="false" />
+        <categoryLink id="f4bf-6f9e-c644-95db" name="San'Shyuum (Prophets)" hidden="false" targetId="947e-4672-3ddb-52a5" primary="false" />
+        <categoryLink id="03d8-6a43-135f-4e7a" name="Mgalekgolo (Hunters)" hidden="false" targetId="4471-8899-6253-eb72" primary="false" />
+        <categoryLink id="ad91-6a4a-f49b-c662" name="Fireteam Model" hidden="false" targetId="e837-d1d4-9fa0-a21a" primary="false">
+          <constraints>
+            <constraint field="selections" scope="parent" value="3.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="d008-9863-b043-f90c" type="min" />
+          </constraints>
+        </categoryLink>
+        <categoryLink id="5cfb-3e48-0f6f-e7c5" name="Weapons" hidden="false" targetId="f2b5-da64-fa98-39eb" primary="false" />
+        <categoryLink id="4852-d641-639f-3a3c" name="Grenades" hidden="false" targetId="539c-6c19-4e8f-bdb3" primary="false" />
+        <categoryLink id="abad-3407-462c-e699" name="Items" hidden="false" targetId="483f-3fa1-11d6-bda4" primary="false" />
+        <categoryLink id="bc88-ab37-4ead-7404" name="Objective Items" hidden="false" targetId="98a4-2a82-7a3d-1735" primary="false" />
+        <categoryLink id="d96f-6869-f643-2612" name="Special Orders" hidden="false" targetId="d703-104b-21a0-c90f" primary="false">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="1dcb-a685-fd70-e139" type="min" />
+            <constraint field="selections" scope="parent" value="3.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="9215-2e8a-b79c-0731" type="max" />
+          </constraints>
+        </categoryLink>
+        <categoryLink id="02e3-2149-c4ca-3d72" name="Command Upgrades" hidden="false" targetId="8bdc-911c-6856-85fb" primary="false" />
+      </categoryLinks>
+    </forceEntry>
+  </forceEntries>
+  <entryLinks>
+    <entryLink id="fb63-a8fa-9a1e-082e" name="Prophet of Regret (Covenant Legend)" hidden="false" collective="false" import="true" targetId="a169-f02c-58d8-aab0" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="366c-7a40-7ca7-86e0" type="max" childId="b000-7778-a0e1-dc01" childName="Prophet of Regret (Covenant Legend)" />
+      </constraints>
+    </entryLink>
+    <entryLink id="f03a-7ff4-e4e4-0b98" name="Sangheili General (Covenant Legend)" hidden="false" collective="false" import="true" targetId="a463-d881-840a-3bf8" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="97ef-a4ba-6a1b-1e5e" type="max" childId="0b68-e99e-5473-23b7" childName="Sangheili General (Covenant Legend)" />
+      </constraints>
+    </entryLink>
+    <entryLink id="8cac-9e51-a437-7be3" name="Kig-Yar Minor (Plasma Pistol)" hidden="false" collective="false" import="true" targetId="5c71-bb55-c17d-f8e6" type="selectionEntry" />
+    <entryLink id="2658-28f7-a46f-ffe0" name="Kig-Yar Minor (Needler)" hidden="false" collective="false" import="true" targetId="b3a7-54f7-6623-8d51" type="selectionEntry" />
+    <entryLink id="d5d2-86ee-52e9-5bf0" name="Kig-Yar Sniper (Beam Rifle)" hidden="false" collective="false" import="true" targetId="82fd-deff-be01-2062" type="selectionEntry" />
+    <entryLink id="e35c-7675-205e-4a6f" name="Mgalekgolo" hidden="false" collective="false" import="true" targetId="bbb5-bebc-357b-b17b" type="selectionEntry" />
+    <entryLink id="d41c-78c7-64f2-5c4c" name="San'Shyuum" hidden="false" collective="false" import="true" targetId="5eff-bdb7-af10-8b24" type="selectionEntry" />
+    <entryLink id="f53e-d3f0-c335-dcf3" name="Sangheili Honour Guard (Fuel Rod Gun)" hidden="false" collective="false" import="true" targetId="8603-413c-3852-342f" type="selectionEntry" />
+    <entryLink id="f870-e0fa-05c9-0cd4" name="Sangheili Honour Guard (Energy Sword)" hidden="false" collective="false" import="true" targetId="418a-e3ff-4b15-4841" type="selectionEntry" />
+    <entryLink id="bef9-dd63-cba4-1fee" name="Sangheili Major" hidden="false" collective="false" import="true" targetId="f4ca-08a8-3f1a-8e6c" type="selectionEntry" />
+    <entryLink id="8f1b-6f1e-0828-2ab6" name="Sangheili Minor (Needler)" hidden="false" collective="false" import="true" targetId="8708-76ac-5f17-270b" type="selectionEntry" />
+    <entryLink id="aa6f-aa15-e8b8-8023" name="Sangheili Minor (Pulse Carbine)" hidden="false" collective="false" import="true" targetId="a257-e94d-c1ef-92c9" type="selectionEntry" />
+    <entryLink id="5f76-2064-7f20-e920" name="Sangheili Minor (Plasma Rifle)" hidden="false" collective="false" import="true" targetId="4f79-04b0-3458-b2e9" type="selectionEntry" />
+    <entryLink id="f5c5-b3f9-f149-813a" name="Sangheili Minor (Energy Sword)" hidden="false" collective="false" import="true" targetId="d1ea-a009-eb0c-b564" type="selectionEntry" />
+    <entryLink id="ed20-4149-c98f-3657" name="Sangheili Ranger (Needle Rifle)" hidden="false" collective="false" import="true" targetId="15c2-e819-cc4d-acff" type="selectionEntry" />
+    <entryLink id="854a-2dd9-75e8-aa28" name="Sangheili Ranger (Plasma Repeater)" hidden="false" collective="false" import="true" targetId="375f-a35d-a2df-726a" type="selectionEntry" />
+    <entryLink id="9a34-1cec-f16f-6510" name="Unggoy Major (Needler)" hidden="false" collective="false" import="true" targetId="d2f9-6216-ea8d-84b7" type="selectionEntry" />
+    <entryLink id="d036-8604-f690-fda2" name="Unggoy Major (Disruptor)" hidden="false" collective="false" import="true" targetId="9bd1-4a4a-c62a-249a" type="selectionEntry" />
+    <entryLink id="39fd-6293-66ff-e1f8" name="Unggoy Minor (Needler)" hidden="false" collective="false" import="true" targetId="d383-2636-54ea-b873" type="selectionEntry" />
+    <entryLink id="e3b0-732a-8608-371f" name="Unggoy Minor (Plasma Pistol)" hidden="false" collective="false" import="true" targetId="78d9-532e-50b4-ac48" type="selectionEntry" />
+    <entryLink id="c7ec-b7df-585c-be3b" name="M6 Spartan Laser" hidden="false" collective="false" import="true" targetId="8b94-efb3-59f4-db29" type="selectionEntry" />
+    <entryLink id="d35d-87f2-13ed-6905" name="Gravity Hammer" hidden="false" collective="false" import="true" targetId="8a63-c042-c023-d322" type="selectionEntry" />
+    <entryLink id="5edf-be4b-64e2-c2a1" name="Energy Sword" hidden="false" collective="false" import="true" targetId="437d-a383-5b31-8e6d" type="selectionEntry" />
+    <entryLink id="e2da-4284-e122-bc6d" name="Skewer" hidden="false" collective="false" import="true" targetId="d4a3-59c2-65c5-d837" type="selectionEntry" />
+    <entryLink id="d685-e9ce-a5b1-b4eb" name="Fuel Rod Gun" hidden="false" collective="false" import="true" targetId="a27d-db87-96c0-bfd6" type="selectionEntry" />
+    <entryLink id="e466-c1d4-a797-9be6" name="M41 SPNKr" hidden="false" collective="false" import="true" targetId="6e20-dbef-dca5-36c4" type="selectionEntry" />
+    <entryLink id="a5e9-8d2c-d9b1-2656" name="Covenant Carbine" hidden="false" collective="false" import="true" targetId="f4c4-b526-ba29-4345" type="selectionEntry" />
+    <entryLink id="f0ff-ee8c-bd57-be8d" name="Brute Shot" hidden="false" collective="false" import="true" targetId="bc6f-e296-4328-6589" type="selectionEntry" />
+    <entryLink id="eea5-8010-afa3-c082" name="BR75 Battle Rifle" hidden="false" collective="false" import="true" targetId="a099-20e4-f975-fc25" type="selectionEntry" />
+    <entryLink id="020c-7a16-177d-c890" name="Shock Rifle" hidden="false" collective="false" import="true" targetId="ba41-1399-9731-7b5c" type="selectionEntry" />
+    <entryLink id="e3ce-340e-6862-c172" name="Plasma Launcher" hidden="false" collective="false" import="true" targetId="d54d-1505-b3b0-fb46" type="selectionEntry" />
+    <entryLink id="6595-e2dd-de03-a27c" name="M7057 Flamethrower" hidden="false" collective="false" import="true" targetId="af99-6ee2-4ce9-b8ec" type="selectionEntry" />
+    <entryLink id="b899-111c-e4a0-f840" name="M319 Grenade Launcher" hidden="false" collective="false" import="true" targetId="4ca9-7f02-f4a9-9188" type="selectionEntry" />
+    <entryLink id="798b-15c2-d018-a980" name="Spike Rifle" hidden="false" collective="false" import="true" targetId="4921-063a-26a6-408f" type="selectionEntry" />
+    <entryLink id="7845-a7cd-abd5-a03b" name="S7 Sniper Rifle" hidden="false" collective="false" import="true" targetId="cb87-c536-2da1-87c9" type="selectionEntry" />
+    <entryLink id="e96e-66e0-fa23-d80a" name="Ravager" hidden="false" collective="false" import="true" targetId="8597-6852-3eb7-4cbf" type="selectionEntry" />
+    <entryLink id="e20e-c90e-275c-3570" name="Focus Rifle" hidden="false" collective="false" import="true" targetId="0f34-b48c-4442-3fab" type="selectionEntry" />
+    <entryLink id="cc5c-59a5-8f9d-1750" name="BR55 Battle Rifle" hidden="false" collective="false" import="true" targetId="27bf-42b1-28db-609b" type="selectionEntry" />
+    <entryLink id="2359-5df5-096a-5e46" name="Sentinel Beam" hidden="false" collective="false" import="true" targetId="dbf1-c673-01a9-7655" type="selectionEntry" />
+    <entryLink id="a6db-ccb7-5c72-310a" name="Plasma Rifle" hidden="false" collective="false" import="true" targetId="216d-527e-abbb-ac43" type="selectionEntry" />
+    <entryLink id="7e1d-dbb9-aaca-ecc0" name="Needle Rifle" hidden="false" collective="false" import="true" targetId="df44-f548-23ab-1ba9" type="selectionEntry" />
+    <entryLink id="8fc3-c722-5226-a121" name="M45 Shotgun" hidden="false" collective="false" import="true" targetId="0831-0a27-6152-8aa6" type="selectionEntry" />
+    <entryLink id="d2c9-2c14-1236-b0c2" name="M392 DMR" hidden="false" collective="false" import="true" targetId="b793-744c-e7c0-956e" type="selectionEntry" />
+    <entryLink id="5d9a-dc03-2c4a-c454" name="Concussion Rifle" hidden="false" collective="false" import="true" targetId="4006-7650-5aeb-50d8" type="selectionEntry" />
+    <entryLink id="9fea-cace-7aa5-f18a" name="VK78 Commando" hidden="false" collective="false" import="true" targetId="1937-244f-423e-9aab" type="selectionEntry" />
+    <entryLink id="438f-2fa6-26ba-5200" name="MLRS-2 Hydra" hidden="false" collective="false" import="true" targetId="21fa-bdba-8e2a-01fe" type="selectionEntry" />
+    <entryLink id="ecc8-2500-681d-e2e1" name="MA40 Assault Rifle" hidden="false" collective="false" import="true" targetId="2b54-a146-7ae2-93ba" type="selectionEntry" />
+    <entryLink id="7bdb-395b-5b82-2439" name="M90 Shotgun" hidden="false" collective="false" import="true" targetId="34cd-258a-1aab-8de1" type="selectionEntry" />
+    <entryLink id="7199-459f-ade4-1854" name="M7S SMG" hidden="false" collective="false" import="true" targetId="c1d9-77eb-9085-3804" type="selectionEntry" />
+    <entryLink id="05bf-1184-d4b1-f098" name="Stalker Rifle" hidden="false" collective="false" import="true" targetId="d382-1049-3988-c13e" type="selectionEntry" />
+    <entryLink id="d8a9-021e-7ae1-2181" name="Plasma Repeater" hidden="false" collective="false" import="true" targetId="3d23-2521-b1bb-67ca" type="selectionEntry" />
+    <entryLink id="8461-fc23-4b7a-9884" name="Needler" hidden="false" collective="false" import="true" targetId="c401-40ae-cfa3-5f44" type="selectionEntry" />
+    <entryLink id="2f28-6978-a851-0bce" name="Mangler" hidden="false" collective="false" import="true" targetId="df63-e40a-6578-54c1" type="selectionEntry" />
+    <entryLink id="e655-a206-cb70-c225" name="Pulse Carbine" hidden="false" collective="false" import="true" targetId="c2d1-0c98-6c70-3e11" type="selectionEntry" />
+    <entryLink id="c5ce-4d83-e56f-558f" name="M6G Magnum" hidden="false" collective="false" import="true" targetId="2cc0-6cf7-79f2-3aa8" type="selectionEntry" />
+    <entryLink id="0cf7-8974-b570-8742" name="Heatwave" hidden="false" collective="false" import="true" targetId="ed24-e91f-5069-4215" type="selectionEntry" />
+    <entryLink id="e662-a8df-87db-cdf3" name="H-165 Target Locator" hidden="false" collective="false" import="true" targetId="5b9a-37fc-24bc-fa29" type="selectionEntry" />
+    <entryLink id="1bec-113a-2cb7-198f" name="CQS48 Bulldog" hidden="false" collective="false" import="true" targetId="ca8f-d5a3-b3f6-80c6" type="selectionEntry" />
+    <entryLink id="570d-716d-43d0-9a1c" name="Cindershot" hidden="false" collective="false" import="true" targetId="41ca-68b4-98f4-fe98" type="selectionEntry" />
+    <entryLink id="4ff6-fbd8-d782-d5de" name="Mauler" hidden="false" collective="false" import="true" targetId="84f9-9066-4884-3869" type="selectionEntry" />
+    <entryLink id="0f59-9db8-3c42-ecfe" name="MA5K 'Avenger' Carbine" hidden="false" collective="false" import="true" targetId="485f-f1cc-cfda-9db1" type="selectionEntry" />
+    <entryLink id="dd63-0de2-4952-b521" name="M6C/SOCOM" hidden="false" collective="false" import="true" targetId="f433-3957-c4ff-8b46" type="selectionEntry" />
+    <entryLink id="5b61-20a3-adac-c383" name="Energy Dagger" hidden="false" collective="false" import="true" targetId="8dab-8772-2be1-a1ef" type="selectionEntry" />
+    <entryLink id="f2d8-5788-7e6c-0b2a" name="Disruptor" hidden="false" collective="false" import="true" targetId="2129-26df-7bf3-68fc" type="selectionEntry" />
+    <entryLink id="2ae0-fcdd-49e5-53f0" name="M168 Demo Charge" hidden="false" collective="false" import="true" targetId="d37a-0834-01a4-9bfa" type="selectionEntry" />
+    <entryLink id="0c45-b1ea-47fd-72c0" name="Plasma Grenade" hidden="false" collective="false" import="true" targetId="962f-6b08-205e-1f82" type="selectionEntry" />
+    <entryLink id="4a84-3d4a-aad5-101d" name="Frag Grenade" hidden="false" collective="false" import="true" targetId="9014-f0b3-15b4-56c7" type="selectionEntry" />
+    <entryLink id="326e-1f51-3f16-1020" name="Dynamo Grenade" hidden="false" collective="false" import="true" targetId="4109-b740-be31-762c" type="selectionEntry" />
+    <entryLink id="d0d0-6d74-98f6-80f3" name="Spike Grenade" hidden="false" collective="false" import="true" targetId="234b-5694-eb4d-5a4d" type="selectionEntry" />
+    <entryLink id="e75c-80f3-f85b-eb27" name="Incendiary Grenade" hidden="false" collective="false" import="true" targetId="1577-3fa3-f7fd-1581" type="selectionEntry" />
+    <entryLink id="770c-741d-953d-6f4e" name="Hardlight Shield" hidden="false" collective="false" import="true" targetId="84ef-72c4-ac02-defb" type="selectionEntry" />
+    <entryLink id="37e2-45b9-9a6e-bc06" name="Repair Field" hidden="false" collective="false" import="true" targetId="4cd8-ab1b-9f07-6569" type="selectionEntry" />
+    <entryLink id="48fd-c852-59b0-e8f8" name="Grappleshot" hidden="false" collective="false" import="true" targetId="8f50-b256-41f9-0623" type="selectionEntry" />
+    <entryLink id="51e9-5c61-38b0-6629" name="Health Pack" hidden="false" collective="false" import="true" targetId="ffd8-ed50-80f6-4dc4" type="selectionEntry" />
+    <entryLink id="3f86-f34f-0b15-916e" name="Quantum Translocator" hidden="false" collective="false" import="true" targetId="864a-bb8d-a569-1ddc" type="selectionEntry" />
+    <entryLink id="ba6f-0dcb-99bd-7ac5" name="Threat Sensor" hidden="false" collective="false" import="true" targetId="7410-8e86-6589-26d1" type="selectionEntry" />
+    <entryLink id="c108-1395-4966-b9a9" name="Shroud Screen" hidden="false" collective="false" import="true" targetId="3304-52c2-0061-b520" type="selectionEntry" />
+    <entryLink id="380f-8a6a-e3d8-59ec" name="Thruster" hidden="false" collective="false" import="true" targetId="dfc3-116e-e016-bde4" type="selectionEntry" />
+    <entryLink id="725d-2545-2d71-0dca" name="Active Camouflage" hidden="false" collective="false" import="true" targetId="0c33-8bb3-1daa-967b" type="selectionEntry" />
+    <entryLink id="7515-4c25-e8d1-8aa0" name="Explosive Ammo" hidden="false" collective="false" import="true" targetId="35ec-f4cb-59ec-9d01" type="selectionEntry" />
+    <entryLink id="2ada-ffdf-942f-91a0" name="Drop Wall" hidden="false" collective="false" import="true" targetId="2620-ca61-0c56-63a6" type="selectionEntry" />
+    <entryLink id="f1b2-16ce-e743-918b" name="Overshield" hidden="false" collective="false" import="true" targetId="0f10-1a8c-53c3-7040" type="selectionEntry" />
+    <entryLink id="bcc9-daca-007a-9251" name="Oddball" hidden="false" collective="false" import="true" targetId="7b6b-59c7-7774-0759" type="selectionEntry" />
+    <entryLink id="ed4a-baeb-afe2-8fe4" name="Bomb" hidden="false" collective="false" import="true" targetId="cd2c-fe74-27b9-83f2" type="selectionEntry" />
+    <entryLink id="7e71-b751-9089-f79d" name="Endless Schemes" hidden="false" collective="false" import="true" targetId="efdb-6672-27ef-2434" type="selectionEntry" />
+    <entryLink id="96fc-fc70-5f2a-4247" name="Hierarchy" hidden="false" collective="false" import="true" targetId="e8e4-9f36-cd60-3ba1" type="selectionEntry" />
+    <entryLink id="2f3b-bce9-4571-b08b" name="Ungoy Plasma Grenade Assault!" hidden="false" collective="false" import="true" targetId="674f-f03f-f9fb-7bf4" type="selectionEntry" />
+    <entryLink id="5a55-709c-9f8f-0c09" name="Plasma Mastery" hidden="false" collective="false" import="true" targetId="1979-71f4-ab73-873b" type="selectionEntry" />
+    <entryLink id="29cd-ccb3-7707-41cd" name="Bonded (Mgalekgolo Only)" hidden="false" collective="false" import="true" targetId="6002-2bd4-7a1f-26fc" type="selectionEntry" />
+    <entryLink id="92a9-c5e3-6bd6-a4dc" name="Extra Command Die (every round)" hidden="false" collective="false" import="true" targetId="702a-f5d7-702c-739b" type="selectionEntry" />
+    <entryLink id="9a6c-a5a5-f4a9-93c0" name="2 x Extra Single use Command Dice (one use Command Dice)" hidden="false" collective="false" import="true" targetId="aba7-4421-0838-73b7" type="selectionEntry" />
+    <entryLink id="1acb-394e-45a9-85c5" name="Extra Command Die (a single round, declare before rolling command)" hidden="false" collective="false" import="true" targetId="c6ad-d909-5f6c-22ee" type="selectionEntry" />
+    <entryLink id="3952-49e4-5e21-ad93" name="Extra d8 (single use, used just like Dice Symbol command die result)" hidden="false" collective="false" import="true" targetId="8cea-b03b-98b1-b5a1" type="selectionEntry" />
+  </entryLinks>
+</catalogue>

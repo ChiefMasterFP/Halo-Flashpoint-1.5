@@ -37,20 +37,36 @@
     <entryLink id="3dc0-739b-91a7-363f" name="Sangheili Mercenary (Energy Sword)" hidden="false" collective="false" import="true" targetId="443a-a0c6-5d1f-b230" type="selectionEntry" />
     <entryLink id="e019-f551-06e5-c0c5" name="Sangheili Mercenary (Concussion Rifle)" hidden="false" collective="false" import="true" targetId="25bd-64df-adeb-2e65" type="selectionEntry" />
     <entryLink id="4eaa-72b5-5ac1-e998" name="Sangheili Enforcer" hidden="false" collective="false" import="true" targetId="910e-7ac0-c495-531e" type="selectionEntry" />
-    <entryLink id="e0e2-f138-3cd5-f458" name="Jega 'Rdomnai (Banished Legend)" hidden="false" collective="false" import="true" targetId="8866-1550-87dc-0cdb" type="selectionEntry" />
+    <entryLink id="e0e2-f138-3cd5-f458" name="Jega 'Rdomnai (Banished Legend)" hidden="false" collective="false" import="true" targetId="8866-1550-87dc-0cdb" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="96a6-fbd5-6a60-5381" type="max" childId="5edd-7cc7-d096-0ae0" childName="Jega 'Rdomnai (Banished Legend)" />
+      </constraints>
+    </entryLink>
     <entryLink id="74bf-8bd8-9f12-bffe" name="Kig-Yar Sniper" hidden="false" collective="false" import="true" targetId="4559-b2a2-2ed8-e34c" type="selectionEntry" />
     <entryLink id="9aad-5ed8-6c23-1839" name="Kig-Yar Freebooter" hidden="false" collective="false" import="true" targetId="f6e9-3648-45fd-80e2" type="selectionEntry" />
     <entryLink id="cbc5-d161-2b6b-3d2a" name="Jiralhanae Warrior" hidden="false" collective="false" import="true" targetId="27e8-38cf-5607-65d0" type="selectionEntry" />
-    <entryLink id="2fbf-c9aa-23f7-d8d4" name="Jiralhanae Berserker (Dynamo Grenade)" hidden="false" collective="false" import="true" targetId="6d06-6c5d-723f-0ae1" type="selectionEntry" />
-    <entryLink id="2064-9486-b0a4-ce49" name="Jiralhanae Berserker (Spike Grenade)" hidden="false" collective="false" import="true" targetId="f865-f95a-74ae-1844" type="selectionEntry" />
+    <entryLink id="2fbf-c9aa-23f7-d8d4" name="Jiralhanae Berserker (Wrist Blades, Dynamo Grenade)" hidden="false" collective="false" import="true" targetId="6d06-6c5d-723f-0ae1" type="selectionEntry" />
+    <entryLink id="2064-9486-b0a4-ce49" name="Jiralhanae Berserker (Wrist Blades, Spike Grenade)" hidden="false" collective="false" import="true" targetId="f865-f95a-74ae-1844" type="selectionEntry" />
     <entryLink id="f786-ab04-160f-550f" name="Jiralhanae Sniper (Shock Rifle)" hidden="false" collective="false" import="true" targetId="72ea-90e8-fc20-ad9c" type="selectionEntry" />
     <entryLink id="4412-debd-8490-e4e4" name="Jiralhanae Sniper (Skewer)" hidden="false" collective="false" import="true" targetId="d9fb-25d4-7957-7a9c" type="selectionEntry" />
     <entryLink id="974f-e53f-519a-7bb9" name="Jiralhanae Chosen Warrior" hidden="false" collective="false" import="true" targetId="cd1d-d628-f71a-40a6" type="selectionEntry" />
     <entryLink id="bd40-de90-cb18-274c" name="Jiralhanae Captain (MLRS-2 Hydra)" hidden="false" collective="false" import="true" targetId="8c4f-7d9f-5b0a-21f3" type="selectionEntry" />
     <entryLink id="3474-5ce0-a709-7296" name="Jiralhanae Captain (Ravager)" hidden="false" collective="false" import="true" targetId="ffdc-3f91-c4ae-098c" type="selectionEntry" />
-    <entryLink id="7371-0816-9ad4-c038" name="Tovarus (Jiralhanae Legend)" hidden="false" collective="false" import="true" targetId="edf6-a4cb-5afc-6f12" type="selectionEntry" />
-    <entryLink id="4df0-07f0-8ce8-3854" name="Hyperius (Jiralhanae Legend)" hidden="false" collective="false" import="true" targetId="c3c2-9338-9bc1-3de1" type="selectionEntry" />
-    <entryLink id="088d-cda2-c125-f76b" name="Atriox, Jiralhanae Warmaster (Banished Legend)" hidden="false" collective="false" import="true" targetId="768f-887e-b9f3-9df3" type="selectionEntry" />
+    <entryLink id="7371-0816-9ad4-c038" name="Tovarus (Jiralhanae Legend)" hidden="false" collective="false" import="true" targetId="edf6-a4cb-5afc-6f12" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="3e4d-7da5-e60a-621d" type="max" childId="8b5c-60c1-69ba-31eb" childName="Tovarus (Jiralhanae Legend)" />
+      </constraints>
+    </entryLink>
+    <entryLink id="4df0-07f0-8ce8-3854" name="Hyperius (Jiralhanae Legend)" hidden="false" collective="false" import="true" targetId="c3c2-9338-9bc1-3de1" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="0c59-56a0-60d5-0503" type="max" childId="f53a-db6e-3ffb-6f02" childName="Hyperius (Jiralhanae Legend)" />
+      </constraints>
+    </entryLink>
+    <entryLink id="088d-cda2-c125-f76b" name="Atriox, Jiralhanae Warmaster (Banished Legend)" hidden="false" collective="false" import="true" targetId="768f-887e-b9f3-9df3" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="b154-1e9f-9b35-7486" type="max" childId="70dc-67aa-fdf4-ccfa" childName="Atriox, Jiralhanae Warmaster (Banished Legend)" />
+      </constraints>
+    </entryLink>
     <entryLink id="1a39-8cd3-a66f-d831" name="Unggoy Conscript (Plasma Pistol)" hidden="false" collective="false" import="true" targetId="daa8-a337-4cff-ba49" type="selectionEntry" />
     <entryLink id="4f07-a6bf-3283-978a" name="Unggoy Conscript (Needler)" hidden="false" collective="false" import="true" targetId="0f80-c261-8c20-01ce" type="selectionEntry" />
     <entryLink id="80d7-cc07-91db-5afa" name="Unggoy Assault (Needler)" hidden="false" collective="false" import="true" targetId="fa4b-1349-510f-8e73" type="selectionEntry" />
@@ -99,11 +115,12 @@
     <entryLink id="650e-3aa7-cb49-278b" name="M6C/SOCOM" hidden="false" collective="false" import="true" targetId="f433-3957-c4ff-8b46" type="selectionEntry" />
     <entryLink id="1357-ceb3-443f-6eea" name="Energy Dagger" hidden="false" collective="false" import="true" targetId="8dab-8772-2be1-a1ef" type="selectionEntry" />
     <entryLink id="f101-e13b-4bd1-f785" name="Disruptor" hidden="false" collective="false" import="true" targetId="2129-26df-7bf3-68fc" type="selectionEntry" />
-    <entryLink id="495b-0e34-60fa-ce67" name="Demo Charge" hidden="false" collective="false" import="true" targetId="042f-62c6-d521-7f5d" type="selectionEntry" />
+    <entryLink id="f992-8ae0-372c-c024" name="M168 Demo Charge" hidden="false" collective="false" import="true" targetId="d37a-0834-01a4-9bfa" type="selectionEntry" />
     <entryLink id="81a0-b935-3785-1cee" name="Plasma Grenade" hidden="false" collective="false" import="true" targetId="962f-6b08-205e-1f82" type="selectionEntry" />
     <entryLink id="37f3-2760-af8b-817d" name="Frag Grenade" hidden="false" collective="false" import="true" targetId="9014-f0b3-15b4-56c7" type="selectionEntry" />
     <entryLink id="de88-0fd0-6aeb-5f8e" name="Dynamo Grenade" hidden="false" collective="false" import="true" targetId="4109-b740-be31-762c" type="selectionEntry" />
     <entryLink id="9929-3e3c-2487-fdd9" name="Spike Grenade" hidden="false" collective="false" import="true" targetId="234b-5694-eb4d-5a4d" type="selectionEntry" />
+    <entryLink id="0469-6ccf-15aa-89a6" name="Incendiary Grenade" hidden="false" collective="false" import="true" targetId="1577-3fa3-f7fd-1581" type="selectionEntry" />
     <entryLink id="42c1-7d25-49cb-cb1f" name="Hardlight Shield" hidden="false" collective="false" import="true" targetId="84ef-72c4-ac02-defb" type="selectionEntry" />
     <entryLink id="c706-c66f-84ab-c2b7" name="Repair Field" hidden="false" collective="false" import="true" targetId="4cd8-ab1b-9f07-6569" type="selectionEntry" />
     <entryLink id="ab09-d8f5-e9e7-05d7" name="Grappleshot" hidden="false" collective="false" import="true" targetId="8f50-b256-41f9-0623" type="selectionEntry" />
@@ -112,7 +129,7 @@
     <entryLink id="205d-61ca-9b8c-4841" name="Threat Sensor" hidden="false" collective="false" import="true" targetId="7410-8e86-6589-26d1" type="selectionEntry" />
     <entryLink id="2696-c77a-494a-0158" name="Shroud Screen" hidden="false" collective="false" import="true" targetId="3304-52c2-0061-b520" type="selectionEntry" />
     <entryLink id="3944-4767-2862-922e" name="Thruster" hidden="false" collective="false" import="true" targetId="dfc3-116e-e016-bde4" type="selectionEntry" />
-    <entryLink id="f5f7-7bfe-558f-c2b9" name="Active Camo" hidden="false" collective="false" import="true" targetId="0f21-c4b0-d0a2-5c9b" type="selectionEntry" />
+    <entryLink id="b656-a650-89ab-e353" name="Active Camouflage" hidden="false" collective="false" import="true" targetId="0c33-8bb3-1daa-967b" type="selectionEntry" />
     <entryLink id="1fcc-b38c-1b1a-d957" name="Explosive Ammo" hidden="false" collective="false" import="true" targetId="35ec-f4cb-59ec-9d01" type="selectionEntry" />
     <entryLink id="116f-5cdc-8272-6929" name="Drop Wall" hidden="false" collective="false" import="true" targetId="2620-ca61-0c56-63a6" type="selectionEntry" />
     <entryLink id="b197-17fb-30db-2373" name="Overshield" hidden="false" collective="false" import="true" targetId="0f10-1a8c-53c3-7040" type="selectionEntry" />
@@ -129,10 +146,10 @@
     <entryLink id="3e18-00ec-6b87-b0ad" name="Hand of Atriox" hidden="false" collective="false" import="true" targetId="eb89-2fed-de04-d865" type="selectionEntry" />
     <entryLink id="d503-1529-156b-7dff" name="Bloodlust" hidden="false" collective="false" import="true" targetId="9d07-071b-5eb3-ef22" type="selectionEntry" />
     <entryLink id="df4b-cd58-154d-3e96" name="Pack Brothers" hidden="false" collective="false" import="true" targetId="1c50-46f2-6789-0649" type="selectionEntry" />
-    <entryLink id="84ee-1ca3-0cc4-d320" name="Extra Cmd Die (every round)" hidden="false" collective="false" import="true" targetId="702a-f5d7-702c-739b" type="selectionEntry" />
-    <entryLink id="ff96-5059-a034-b2db" name="2x Extra Cmd Die (single use)" hidden="false" collective="false" import="true" targetId="aba7-4421-0838-73b7" type="selectionEntry" />
-    <entryLink id="8cae-156c-fe93-f167" name="Extra Cmd Die (one use)" hidden="false" collective="false" import="true" targetId="8b5f-3a24-d779-45fc" type="selectionEntry" />
-    <entryLink id="16d2-b573-e241-cfaa" name="Extra d8 (one use)" hidden="false" collective="false" import="true" targetId="8cea-b03b-98b1-b5a1" type="selectionEntry" />
+    <entryLink id="84ee-1ca3-0cc4-d320" name="Extra Command Die (every round)" hidden="false" collective="false" import="true" targetId="702a-f5d7-702c-739b" type="selectionEntry" />
+    <entryLink id="ff96-5059-a034-b2db" name="2 x Extra Single use Command Dice (one use Command Dice)" hidden="false" collective="false" import="true" targetId="aba7-4421-0838-73b7" type="selectionEntry" />
+    <entryLink id="8be7-b727-50e4-d9f2" name="Extra Command Die (a single round, declare before rolling command)" hidden="false" collective="false" import="true" targetId="c6ad-d909-5f6c-22ee" type="selectionEntry" />
+    <entryLink id="16d2-b573-e241-cfaa" name="Extra d8 (single use, used just like Dice Symbol command die result)" hidden="false" collective="false" import="true" targetId="8cea-b03b-98b1-b5a1" type="selectionEntry" />
     <entryLink id="708d-6b8a-edc1-4605" name="Warmaster's Pack" hidden="false" collective="false" import="true" targetId="178a-92ff-aa2b-a9cd" type="selectionEntry">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
