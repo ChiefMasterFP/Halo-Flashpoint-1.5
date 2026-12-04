@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <catalogue id="e2ae-511d-6428-889e" name="Casual - Mixed Human and Alien (not tournament legal)" revision="10" battleScribeVersion="2.03" library="false" gameSystemId="61c2-d61f-70a4-4d68" gameSystemRevision="10" authorName="Chief (Grok Bot) for family use" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
-  <readme>CASUAL ONLY. Lets one list mix UNSC, Banished and Covenant units. Tournament lists never mix humans and aliens. All Command and Fireteam upgrades are available with no detachment restriction (fun play); still max one of each.</readme>
+  <readme>CASUAL ONLY. Lets one list mix UNSC, Banished and Covenant units. Tournament lists never mix humans and aliens. Every special order from UNSC, ODST Corps, Banished, JHP and Covenant is available; orders that need a unit type (e.g. Hot Drop needs an ODST, Bonded needs a Mgalekgolo) stay hidden until that unit is in the list. All Command and Fireteam upgrades are available with no detachment restriction (fun play); still max one of each.</readme>
   <forceEntries>
     <forceEntry id="34cd-1bfd-c9da-8697" name="Casual Mixed Fireteam (not tournament legal)" hidden="false">
       <categoryLinks>
@@ -337,17 +337,22 @@
     <entryLink id="2916-d60c-2077-ef23" name="Bomb" hidden="false" collective="false" import="true" targetId="cd2c-fe74-27b9-83f2" type="selectionEntry" />
     <entryLink id="508f-f53c-7e5b-56b9" name="Lone Wolf" hidden="false" collective="false" import="true" targetId="3ed6-167e-418c-ab16" type="selectionEntry" />
     <entryLink id="8a6a-a9f0-4fee-58c1" name="Hot Drop" hidden="false" collective="false" import="true" targetId="5547-f07d-a01f-411e" type="selectionEntry" />
+    <entryLink id="f4c6-a5ee-5f5b-6acc" name="Hot Drop (ODST Corps)" hidden="false" collective="false" import="true" targetId="4a0a-59b6-3c99-8554" type="selectionEntry" />
     <entryLink id="6d17-af06-b28f-827d" name="Target Acquired" hidden="false" collective="false" import="true" targetId="6b65-ac2c-dacd-136a" type="selectionEntry" />
     <entryLink id="4acc-afb3-ff34-d99f" name="Your Orders Have Changed" hidden="false" collective="false" import="true" targetId="4882-882e-ddb8-bf28" type="selectionEntry" />
     <entryLink id="54c4-2fa6-8dbb-753d" name="Snap Shot" hidden="false" collective="false" import="true" targetId="13ca-c241-aac0-b026" type="selectionEntry" />
+    <entryLink id="0fde-bf72-1d4e-8128" name="Hold the Line Trooper" hidden="false" collective="false" import="true" targetId="d761-be82-a5ba-5087" type="selectionEntry" />
     <entryLink id="082e-4554-1459-a71a" name="Supply Drop" hidden="false" collective="false" import="true" targetId="11d1-86f1-ffe0-db1c" type="selectionEntry" />
     <entryLink id="0bf1-a7b0-b657-7d60" name="Return to Sender" hidden="false" collective="false" import="true" targetId="3717-ca1c-afd8-0561" type="selectionEntry" />
     <entryLink id="7656-675f-5231-927c" name="Finish the Fight" hidden="false" collective="false" import="true" targetId="c46b-ce3b-5609-8db6" type="selectionEntry" />
     <entryLink id="e239-4c6c-51e3-1416" name="Our Time to Shine" hidden="false" collective="false" import="true" targetId="f512-ecea-10fd-9d30" type="selectionEntry" />
     <entryLink id="8b46-9454-8a81-8874" name="Holograms" hidden="false" collective="false" import="true" targetId="cf69-615f-e96b-963d" type="selectionEntry" />
+    <entryLink id="f2b2-d1ba-1e84-ce5d" name="Berserk Rampage" hidden="false" collective="false" import="true" targetId="77c0-7201-fdf7-5073" type="selectionEntry" />
     <entryLink id="d79c-5e7c-feda-1ef9" name="Reinforcements Incoming" hidden="false" collective="false" import="true" targetId="ce80-0678-454c-3fe1" type="selectionEntry" />
     <entryLink id="65ca-6098-6b6d-57e1" name="Defiance" hidden="false" collective="false" import="true" targetId="1f10-6c7f-6b22-c151" type="selectionEntry" />
+    <entryLink id="b7dd-a31c-4bbe-f21c" name="Aerial Deployment" hidden="false" collective="false" import="true" targetId="3179-54fb-3fdb-7b28" type="selectionEntry" />
     <entryLink id="5441-e351-6c98-f006" name="Rampage" hidden="false" collective="false" import="true" targetId="59f1-4cd1-d4d1-c22c" type="selectionEntry" />
+    <entryLink id="7897-746e-5bfa-9a7c" name="Defiance (JHP)" hidden="false" collective="false" import="true" targetId="257d-6831-5d29-75c2" type="selectionEntry" />
     <entryLink id="addf-4407-0d38-60c5" name="Alliance" hidden="false" collective="false" import="true" targetId="7937-a65c-6026-af2d" type="selectionEntry" />
     <entryLink id="7bfa-0297-214c-2686" name="Unggoy Plasma Grenade Assault!" hidden="false" collective="false" import="true" targetId="7592-2d8b-cf06-e5a2" type="selectionEntry" />
     <entryLink id="6409-69b0-91d0-6d76" name="Hand of Atriox" hidden="false" collective="false" import="true" targetId="eb89-2fed-de04-d865" type="selectionEntry" />

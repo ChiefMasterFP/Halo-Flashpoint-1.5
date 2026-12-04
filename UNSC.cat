@@ -190,18 +190,189 @@
     <entryLink id="2ffe-40f9-416d-e384" name="Overshield" hidden="false" collective="false" import="true" targetId="0f10-1a8c-53c3-7040" type="selectionEntry" />
     <entryLink id="6e5d-d47e-3f01-e071" name="Oddball" hidden="false" collective="false" import="true" targetId="7b6b-59c7-7774-0759" type="selectionEntry" />
     <entryLink id="8a8d-242e-6f4a-8f79" name="Bomb" hidden="false" collective="false" import="true" targetId="cd2c-fe74-27b9-83f2" type="selectionEntry" />
-    <entryLink id="9322-80fe-b327-876b" name="Lone Wolf" hidden="false" collective="false" import="true" targetId="3ed6-167e-418c-ab16" type="selectionEntry" />
-    <entryLink id="a949-a2e4-eecd-64c1" name="Hot Drop" hidden="false" collective="false" import="true" targetId="5547-f07d-a01f-411e" type="selectionEntry" />
-    <entryLink id="7026-59fb-deec-4b64" name="Hot Drop (ODST Corps)" hidden="false" collective="false" import="true" targetId="4a0a-59b6-3c99-8554" type="selectionEntry" />
+    <entryLink id="9322-80fe-b327-876b" name="Lone Wolf" hidden="false" collective="false" import="true" targetId="3ed6-167e-418c-ab16" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="3ca7-9e49-71b7-020c" value="0.0">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="3ca7-9e49-71b7-020c" type="max" />
+      </constraints>
+    </entryLink>
+    <entryLink id="a949-a2e4-eecd-64c1" name="Hot Drop" hidden="false" collective="false" import="true" targetId="5547-f07d-a01f-411e" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="6b6d-24ed-8f7d-e5e7" value="0.0">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="b613-9f29-bc38-19d5" value="0.0">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="6b6d-24ed-8f7d-e5e7" type="max" />
+        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="b613-9f29-bc38-19d5" type="max" />
+      </constraints>
+    </entryLink>
+    <entryLink id="7026-59fb-deec-4b64" name="Hot Drop (ODST Corps)" hidden="false" collective="false" import="true" targetId="4a0a-59b6-3c99-8554" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="equalTo" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="4962-b040-9693-52d2" value="0.0">
+          <conditions>
+            <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="equalTo" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="4962-b040-9693-52d2" type="max" />
+      </constraints>
+    </entryLink>
     <entryLink id="b585-39a4-36f0-fad6" name="Target Acquired" hidden="false" collective="false" import="true" targetId="6b65-ac2c-dacd-136a" type="selectionEntry" />
-    <entryLink id="5e5d-6a75-fe1b-80d2" name="Your Orders Have Changed" hidden="false" collective="false" import="true" targetId="4882-882e-ddb8-bf28" type="selectionEntry" />
-    <entryLink id="d24e-31ba-3d6c-05c5" name="Snap Shot" hidden="false" collective="false" import="true" targetId="13ca-c241-aac0-b026" type="selectionEntry" />
-    <entryLink id="1350-48f1-2ef9-f306" name="Hold the Line Trooper" hidden="false" collective="false" import="true" targetId="d761-be82-a5ba-5087" type="selectionEntry" />
-    <entryLink id="3749-570c-df0b-997a" name="Supply Drop" hidden="false" collective="false" import="true" targetId="11d1-86f1-ffe0-db1c" type="selectionEntry" />
-    <entryLink id="f7a0-4fd5-4930-f23d" name="Return to Sender" hidden="false" collective="false" import="true" targetId="3717-ca1c-afd8-0561" type="selectionEntry" />
-    <entryLink id="f443-4299-d3c2-e0a9" name="Finish the Fight" hidden="false" collective="false" import="true" targetId="c46b-ce3b-5609-8db6" type="selectionEntry" />
+    <entryLink id="5e5d-6a75-fe1b-80d2" name="Your Orders Have Changed" hidden="false" collective="false" import="true" targetId="4882-882e-ddb8-bf28" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="108c-c950-51ce-6e24" value="0.0">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="108c-c950-51ce-6e24" type="max" />
+      </constraints>
+    </entryLink>
+    <entryLink id="d24e-31ba-3d6c-05c5" name="Snap Shot" hidden="false" collective="false" import="true" targetId="13ca-c241-aac0-b026" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="b03c-d876-61ff-854c" value="0.0">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="b03c-d876-61ff-854c" type="max" />
+      </constraints>
+    </entryLink>
+    <entryLink id="1350-48f1-2ef9-f306" name="Hold the Line Trooper" hidden="false" collective="false" import="true" targetId="d761-be82-a5ba-5087" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="equalTo" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="23bf-17a2-980b-4e37" value="0.0">
+          <conditions>
+            <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="equalTo" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="23bf-17a2-980b-4e37" type="max" />
+      </constraints>
+    </entryLink>
+    <entryLink id="3749-570c-df0b-997a" name="Supply Drop" hidden="false" collective="false" import="true" targetId="11d1-86f1-ffe0-db1c" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="826a-d7d2-d89c-5486" value="0.0">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="826a-d7d2-d89c-5486" type="max" />
+      </constraints>
+    </entryLink>
+    <entryLink id="f7a0-4fd5-4930-f23d" name="Return to Sender" hidden="false" collective="false" import="true" targetId="3717-ca1c-afd8-0561" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="114c-7f27-b645-6d8c" value="0.0">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="114c-7f27-b645-6d8c" type="max" />
+      </constraints>
+    </entryLink>
+    <entryLink id="f443-4299-d3c2-e0a9" name="Finish the Fight" hidden="false" collective="false" import="true" targetId="c46b-ce3b-5609-8db6" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="d155-2d47-e264-e6f9" value="0.0">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="d155-2d47-e264-e6f9" type="max" />
+      </constraints>
+    </entryLink>
     <entryLink id="a740-26d5-053e-16e6" name="Our Time to Shine" hidden="false" collective="false" import="true" targetId="f512-ecea-10fd-9d30" type="selectionEntry" />
-    <entryLink id="af71-2555-9c03-52be" name="Holograms" hidden="false" collective="false" import="true" targetId="cf69-615f-e96b-963d" type="selectionEntry" />
+    <entryLink id="af71-2555-9c03-52be" name="Holograms" hidden="false" collective="false" import="true" targetId="cf69-615f-e96b-963d" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="1de6-66d5-806e-31ce" value="0.0">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="1de6-66d5-806e-31ce" type="max" />
+      </constraints>
+    </entryLink>
     <entryLink id="5a74-3f72-f5ec-cb3e" name="Extra Command Die (every round)" hidden="false" collective="false" import="true" targetId="702a-f5d7-702c-739b" type="selectionEntry" />
     <entryLink id="83f3-7d5b-4d75-7c3c" name="2 x Extra Single use Command Dice (one use Command Dice)" hidden="false" collective="false" import="true" targetId="aba7-4421-0838-73b7" type="selectionEntry" />
     <entryLink id="e4e3-e6fa-eee1-68ec" name="Extra Command Die (a single round, declare before rolling command)" hidden="false" collective="false" import="true" targetId="c6ad-d909-5f6c-22ee" type="selectionEntry" />

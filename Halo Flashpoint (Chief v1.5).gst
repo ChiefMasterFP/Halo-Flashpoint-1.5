@@ -13128,21 +13128,10 @@
             <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4deb-fde0-7cb0-984c" type="equalTo" />
           </conditions>
         </modifier>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
-          </conditions>
-        </modifier>
-        <modifier type="set" field="e34d-1d73-df19-9f4d" value="0.0">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
-          </conditions>
-        </modifier>
       </modifiers>
       <constraints>
         <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8921-4483-f4fa-9e29" type="max" />
         <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="37b7-2eca-a688-d71e" type="max" />
-        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="e34d-1d73-df19-9f4d" type="max" />
       </constraints>
       <profiles>
         <profile id="35c8-b907-5b77-c9d6" name="Lone Wolf" hidden="false" typeId="71a7-6028-5832-7174" typeName="Special Order">
@@ -13171,32 +13160,10 @@
             <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="9f5b-6fa7-b09b-17ba" type="equalTo" />
           </conditions>
         </modifier>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
-          </conditions>
-        </modifier>
-        <modifier type="set" field="01e6-ef73-0fbf-ece4" value="0.0">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
-          </conditions>
-        </modifier>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
-          </conditions>
-        </modifier>
-        <modifier type="set" field="e995-face-e0c8-bdda" value="0.0">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
-          </conditions>
-        </modifier>
       </modifiers>
       <constraints>
         <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="850d-f8c3-66e3-73d5" type="max" />
         <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="0a66-c4a3-4f09-8538" type="max" />
-        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="01e6-ef73-0fbf-ece4" type="max" />
-        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="e995-face-e0c8-bdda" type="max" />
       </constraints>
       <profiles>
         <profile id="cd06-b07d-5046-60bf" name="Hot Drop" hidden="false" typeId="71a7-6028-5832-7174" typeName="Special Order">
@@ -13217,12 +13184,12 @@
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
-            <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="equalTo" />
+            <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="9f5b-6fa7-b09b-17ba" type="equalTo" />
           </conditions>
         </modifier>
         <modifier type="set" field="4e09-41be-eecd-4d2c" value="0.0">
           <conditions>
-            <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="equalTo" />
+            <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="9f5b-6fa7-b09b-17ba" type="equalTo" />
           </conditions>
         </modifier>
       </modifiers>
@@ -13276,21 +13243,10 @@
             <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ea2b-147b-2619-2738" type="equalTo" />
           </conditions>
         </modifier>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
-          </conditions>
-        </modifier>
-        <modifier type="set" field="70cb-ecf9-5d1a-adf8" value="0.0">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
-          </conditions>
-        </modifier>
       </modifiers>
       <constraints>
         <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6aca-80e0-8346-8c6d" type="max" />
         <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="66dc-f9f7-e3bc-da7d" type="max" />
-        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="70cb-ecf9-5d1a-adf8" type="max" />
       </constraints>
       <profiles>
         <profile id="9238-6406-2ada-1faf" name="Your Orders Have Changed" hidden="false" typeId="71a7-6028-5832-7174" typeName="Special Order">
@@ -13319,21 +13275,10 @@
             <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="a4c9-8152-47e0-0cb7" type="equalTo" />
           </conditions>
         </modifier>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
-          </conditions>
-        </modifier>
-        <modifier type="set" field="9453-2420-27eb-67c2" value="0.0">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
-          </conditions>
-        </modifier>
       </modifiers>
       <constraints>
         <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8806-b3fc-c9c5-233c" type="max" />
         <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="cdef-36bf-d5f6-12e3" type="max" />
-        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="9453-2420-27eb-67c2" type="max" />
       </constraints>
       <profiles>
         <profile id="6b86-af36-4916-2e09" name="Snap Shot" hidden="false" typeId="71a7-6028-5832-7174" typeName="Special Order">
@@ -13354,12 +13299,12 @@
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditions>
-            <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="equalTo" />
+            <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="9655-442a-9c02-0bcf" type="equalTo" />
           </conditions>
         </modifier>
         <modifier type="set" field="664c-cff5-1b1a-040e" value="0.0">
           <conditions>
-            <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="equalTo" />
+            <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="9655-442a-9c02-0bcf" type="equalTo" />
           </conditions>
         </modifier>
       </modifiers>
@@ -13383,21 +13328,8 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="11d1-86f1-ffe0-db1c" name="Supply Drop" hidden="false" collective="false" import="true" type="upgrade">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
-          </conditions>
-        </modifier>
-        <modifier type="set" field="068e-840a-2d52-4eed" value="0.0">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
-          </conditions>
-        </modifier>
-      </modifiers>
       <constraints>
         <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9859-37d2-7cd4-aef3" type="max" />
-        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="068e-840a-2d52-4eed" type="max" />
       </constraints>
       <profiles>
         <profile id="925e-0db0-9e05-8921" name="Supply Drop" hidden="false" typeId="71a7-6028-5832-7174" typeName="Special Order">
@@ -13426,21 +13358,10 @@
             <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="a4c9-8152-47e0-0cb7" type="equalTo" />
           </conditions>
         </modifier>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
-          </conditions>
-        </modifier>
-        <modifier type="set" field="0ef0-dd91-c4ca-5745" value="0.0">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
-          </conditions>
-        </modifier>
       </modifiers>
       <constraints>
         <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="da1a-f05d-5c5e-0c24" type="max" />
         <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="41e1-98e1-d0ad-1615" type="max" />
-        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="0ef0-dd91-c4ca-5745" type="max" />
       </constraints>
       <profiles>
         <profile id="19c5-e92e-46fe-1640" name="Return to Sender" hidden="false" typeId="71a7-6028-5832-7174" typeName="Special Order">
@@ -13479,21 +13400,10 @@
             </conditionGroup>
           </conditionGroups>
         </modifier>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
-          </conditions>
-        </modifier>
-        <modifier type="set" field="a042-d014-3fb0-478c" value="0.0">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
-          </conditions>
-        </modifier>
       </modifiers>
       <constraints>
         <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="93fe-5420-2c03-c311" type="max" />
         <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="b565-01ae-22d4-c891" type="max" />
-        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="a042-d014-3fb0-478c" type="max" />
       </constraints>
       <profiles>
         <profile id="58e7-db8f-4736-7acb" name="Finish the Fight" hidden="false" typeId="71a7-6028-5832-7174" typeName="Special Order">
@@ -13573,21 +13483,10 @@
             </conditionGroup>
           </conditionGroups>
         </modifier>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
-          </conditions>
-        </modifier>
-        <modifier type="set" field="a0e0-611b-57a7-c658" value="0.0">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="f423-656e-673f-51b0" type="atLeast" />
-          </conditions>
-        </modifier>
       </modifiers>
       <constraints>
         <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a62e-10d8-87d5-f00c" type="max" />
         <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="a0ae-fb8e-44a5-f086" type="max" />
-        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="a0e0-611b-57a7-c658" type="max" />
       </constraints>
       <profiles>
         <profile id="bca3-e298-c57e-7ea0" name="Holograms" hidden="false" typeId="71a7-6028-5832-7174" typeName="Special Order">
@@ -13607,24 +13506,14 @@
     <selectionEntry id="77c0-7201-fdf7-5073" name="Berserk Rampage" hidden="false" collective="false" import="true" type="upgrade">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
-          <conditionGroups>
-            <conditionGroup type="or">
-              <conditions>
-                <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="equalTo" />
-                <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="6b0d-c2d8-e4ac-3b69" type="equalTo" />
-              </conditions>
-            </conditionGroup>
-          </conditionGroups>
+          <conditions>
+            <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="6b0d-c2d8-e4ac-3b69" type="equalTo" />
+          </conditions>
         </modifier>
         <modifier type="set" field="6df0-91b1-fa05-128f" value="0.0">
-          <conditionGroups>
-            <conditionGroup type="or">
-              <conditions>
-                <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="equalTo" />
-                <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="6b0d-c2d8-e4ac-3b69" type="equalTo" />
-              </conditions>
-            </conditionGroup>
-          </conditionGroups>
+          <conditions>
+            <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="6b0d-c2d8-e4ac-3b69" type="equalTo" />
+          </conditions>
         </modifier>
       </modifiers>
       <constraints>
@@ -13658,21 +13547,10 @@
             <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="76d6-aa41-a970-e81a" type="equalTo" />
           </conditions>
         </modifier>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
-          </conditions>
-        </modifier>
-        <modifier type="set" field="5249-6a8b-b80b-264c" value="0.0">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
-          </conditions>
-        </modifier>
       </modifiers>
       <constraints>
         <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6b49-7c06-2a65-faa1" type="max" />
         <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="a751-b510-efc2-c251" type="max" />
-        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="5249-6a8b-b80b-264c" type="max" />
       </constraints>
       <profiles>
         <profile id="f8e6-783e-ad6d-3d0a" name="Reinforcements Incoming" hidden="false" typeId="71a7-6028-5832-7174" typeName="Special Order">
@@ -13701,32 +13579,10 @@
             <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="768f-887e-b9f3-9df3" type="equalTo" />
           </conditions>
         </modifier>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
-          </conditions>
-        </modifier>
-        <modifier type="set" field="5bdb-6096-3fc7-effa" value="0.0">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
-          </conditions>
-        </modifier>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
-          </conditions>
-        </modifier>
-        <modifier type="set" field="35a9-0bbb-4df6-38bf" value="0.0">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
-          </conditions>
-        </modifier>
       </modifiers>
       <constraints>
         <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="64da-d929-1c84-1eba" type="max" />
         <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="ac82-d375-3df7-7820" type="max" />
-        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="5bdb-6096-3fc7-effa" type="max" />
-        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="35a9-0bbb-4df6-38bf" type="max" />
       </constraints>
       <profiles>
         <profile id="6829-66ac-3f96-ed63" name="Defiance" hidden="false" typeId="71a7-6028-5832-7174" typeName="Special Order">
@@ -13747,35 +13603,21 @@
       <modifiers>
         <modifier type="set" field="hidden" value="true">
           <conditionGroups>
-            <conditionGroup type="or">
+            <conditionGroup type="and">
               <conditions>
-                <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="equalTo" />
+                <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d251-6fa8-833c-d2d3" type="equalTo" />
+                <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="131e-a106-9207-f994" type="equalTo" />
               </conditions>
-              <conditionGroups>
-                <conditionGroup type="and">
-                  <conditions>
-                    <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d251-6fa8-833c-d2d3" type="equalTo" />
-                    <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="131e-a106-9207-f994" type="equalTo" />
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
             </conditionGroup>
           </conditionGroups>
         </modifier>
         <modifier type="set" field="e1e8-8025-cfd6-326b" value="0.0">
           <conditionGroups>
-            <conditionGroup type="or">
+            <conditionGroup type="and">
               <conditions>
-                <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="equalTo" />
+                <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d251-6fa8-833c-d2d3" type="equalTo" />
+                <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="131e-a106-9207-f994" type="equalTo" />
               </conditions>
-              <conditionGroups>
-                <conditionGroup type="and">
-                  <conditions>
-                    <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d251-6fa8-833c-d2d3" type="equalTo" />
-                    <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="131e-a106-9207-f994" type="equalTo" />
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
             </conditionGroup>
           </conditionGroups>
         </modifier>
@@ -13811,21 +13653,10 @@
             <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="6b0d-c2d8-e4ac-3b69" type="equalTo" />
           </conditions>
         </modifier>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
-          </conditions>
-        </modifier>
-        <modifier type="set" field="1631-e523-5e08-d7a5" value="0.0">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
-          </conditions>
-        </modifier>
       </modifiers>
       <constraints>
         <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7e72-ad02-541c-a7bd" type="max" />
         <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="2c6a-f898-0db4-b5da" type="max" />
-        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="1631-e523-5e08-d7a5" type="max" />
       </constraints>
       <profiles>
         <profile id="2134-35d5-1615-6d6c" name="Rampage" hidden="false" typeId="71a7-6028-5832-7174" typeName="Special Order">
@@ -13845,24 +13676,14 @@
     <selectionEntry id="257d-6831-5d29-75c2" name="Defiance (JHP)" hidden="false" collective="false" import="true" type="upgrade">
       <modifiers>
         <modifier type="set" field="hidden" value="true">
-          <conditionGroups>
-            <conditionGroup type="or">
-              <conditions>
-                <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="equalTo" />
-                <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="768f-887e-b9f3-9df3" type="equalTo" />
-              </conditions>
-            </conditionGroup>
-          </conditionGroups>
+          <conditions>
+            <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="768f-887e-b9f3-9df3" type="equalTo" />
+          </conditions>
         </modifier>
         <modifier type="set" field="9a35-e5d1-c454-062d" value="0.0">
-          <conditionGroups>
-            <conditionGroup type="or">
-              <conditions>
-                <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="equalTo" />
-                <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="768f-887e-b9f3-9df3" type="equalTo" />
-              </conditions>
-            </conditionGroup>
-          </conditionGroups>
+          <conditions>
+            <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="768f-887e-b9f3-9df3" type="equalTo" />
+          </conditions>
         </modifier>
       </modifiers>
       <constraints>
@@ -13885,21 +13706,8 @@
       </costs>
     </selectionEntry>
     <selectionEntry id="7937-a65c-6026-af2d" name="Alliance" hidden="false" collective="false" import="true" type="upgrade">
-      <modifiers>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
-          </conditions>
-        </modifier>
-        <modifier type="set" field="8e1a-8a82-bdc0-2c5a" value="0.0">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
-          </conditions>
-        </modifier>
-      </modifiers>
       <constraints>
         <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5e3a-d4be-2aab-2c1a" type="max" />
-        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="8e1a-8a82-bdc0-2c5a" type="max" />
       </constraints>
       <profiles>
         <profile id="4fe8-21cc-9683-cdc7" name="Alliance" hidden="false" typeId="71a7-6028-5832-7174" typeName="Special Order">
@@ -13928,21 +13736,10 @@
             <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="5c4d-42ee-4f9f-c4a6" type="equalTo" />
           </conditions>
         </modifier>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
-          </conditions>
-        </modifier>
-        <modifier type="set" field="fef6-d46c-a5bf-ca66" value="0.0">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
-          </conditions>
-        </modifier>
       </modifiers>
       <constraints>
         <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7a30-5aef-b8cf-1d26" type="max" />
         <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="d723-4587-92ea-6272" type="max" />
-        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="fef6-d46c-a5bf-ca66" type="max" />
       </constraints>
       <profiles>
         <profile id="808d-c0a7-34e9-0bcb" name="Unggoy Plasma Grenade Assault!" hidden="false" typeId="71a7-6028-5832-7174" typeName="Special Order">
@@ -13983,21 +13780,10 @@
             </conditionGroup>
           </conditionGroups>
         </modifier>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
-          </conditions>
-        </modifier>
-        <modifier type="set" field="c848-e7f8-778e-61fa" value="0.0">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
-          </conditions>
-        </modifier>
       </modifiers>
       <constraints>
         <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f480-3d2c-7680-7156" type="max" />
         <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="fdec-ca97-40c0-8af5" type="max" />
-        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="c848-e7f8-778e-61fa" type="max" />
       </constraints>
       <profiles>
         <profile id="44cd-730c-e15b-5e6c" name="Hand of Atriox" hidden="false" typeId="71a7-6028-5832-7174" typeName="Special Order">
@@ -14036,21 +13822,10 @@
             </conditionGroup>
           </conditionGroups>
         </modifier>
-        <modifier type="set" field="hidden" value="true">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
-          </conditions>
-        </modifier>
-        <modifier type="set" field="a3d2-5174-5ae9-2cd2" value="0.0">
-          <conditions>
-            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
-          </conditions>
-        </modifier>
       </modifiers>
       <constraints>
         <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="67cb-98fc-2277-6ee4" type="max" />
         <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="1f1f-78d2-8cef-0b40" type="max" />
-        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="a3d2-5174-5ae9-2cd2" type="max" />
       </constraints>
       <profiles>
         <profile id="c6b3-452f-93a5-d2aa" name="Bloodlust" hidden="false" typeId="71a7-6028-5832-7174" typeName="Special Order">

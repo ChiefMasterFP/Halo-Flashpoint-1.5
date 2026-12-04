@@ -135,16 +135,187 @@
     <entryLink id="b197-17fb-30db-2373" name="Overshield" hidden="false" collective="false" import="true" targetId="0f10-1a8c-53c3-7040" type="selectionEntry" />
     <entryLink id="8dc3-29f0-09c9-35d7" name="Oddball" hidden="false" collective="false" import="true" targetId="7b6b-59c7-7774-0759" type="selectionEntry" />
     <entryLink id="ca3b-f6c6-cc90-3da1" name="Bomb" hidden="false" collective="false" import="true" targetId="cd2c-fe74-27b9-83f2" type="selectionEntry" />
-    <entryLink id="62b6-e9f1-215d-cff9" name="Berserk Rampage" hidden="false" collective="false" import="true" targetId="77c0-7201-fdf7-5073" type="selectionEntry" />
-    <entryLink id="0083-f7fc-b201-e14e" name="Reinforcements Incoming" hidden="false" collective="false" import="true" targetId="ce80-0678-454c-3fe1" type="selectionEntry" />
-    <entryLink id="0254-eb1b-71af-f909" name="Defiance" hidden="false" collective="false" import="true" targetId="1f10-6c7f-6b22-c151" type="selectionEntry" />
-    <entryLink id="fcb7-1e91-f7cf-2444" name="Aerial Deployment" hidden="false" collective="false" import="true" targetId="3179-54fb-3fdb-7b28" type="selectionEntry" />
-    <entryLink id="fca7-d598-8020-4719" name="Rampage" hidden="false" collective="false" import="true" targetId="59f1-4cd1-d4d1-c22c" type="selectionEntry" />
-    <entryLink id="877a-24f7-166f-e672" name="Defiance (JHP)" hidden="false" collective="false" import="true" targetId="257d-6831-5d29-75c2" type="selectionEntry" />
-    <entryLink id="3f55-3d0d-dbf5-4a82" name="Alliance" hidden="false" collective="false" import="true" targetId="7937-a65c-6026-af2d" type="selectionEntry" />
-    <entryLink id="5ac1-b763-1d5a-a43a" name="Unggoy Plasma Grenade Assault!" hidden="false" collective="false" import="true" targetId="7592-2d8b-cf06-e5a2" type="selectionEntry" />
-    <entryLink id="3e18-00ec-6b87-b0ad" name="Hand of Atriox" hidden="false" collective="false" import="true" targetId="eb89-2fed-de04-d865" type="selectionEntry" />
-    <entryLink id="d503-1529-156b-7dff" name="Bloodlust" hidden="false" collective="false" import="true" targetId="9d07-071b-5eb3-ef22" type="selectionEntry" />
+    <entryLink id="62b6-e9f1-215d-cff9" name="Berserk Rampage" hidden="false" collective="false" import="true" targetId="77c0-7201-fdf7-5073" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="equalTo" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="f327-ce99-5588-d379" value="0.0">
+          <conditions>
+            <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="equalTo" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="f327-ce99-5588-d379" type="max" />
+      </constraints>
+    </entryLink>
+    <entryLink id="0083-f7fc-b201-e14e" name="Reinforcements Incoming" hidden="false" collective="false" import="true" targetId="ce80-0678-454c-3fe1" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="6ca9-509a-1496-0439" value="0.0">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="6ca9-509a-1496-0439" type="max" />
+      </constraints>
+    </entryLink>
+    <entryLink id="0254-eb1b-71af-f909" name="Defiance" hidden="false" collective="false" import="true" targetId="1f10-6c7f-6b22-c151" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="399e-6beb-d526-ff93" value="0.0">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="b315-b00c-0224-3da9" value="0.0">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="399e-6beb-d526-ff93" type="max" />
+        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="b315-b00c-0224-3da9" type="max" />
+      </constraints>
+    </entryLink>
+    <entryLink id="fcb7-1e91-f7cf-2444" name="Aerial Deployment" hidden="false" collective="false" import="true" targetId="3179-54fb-3fdb-7b28" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="equalTo" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="dedf-19de-b9f4-9a35" value="0.0">
+          <conditions>
+            <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="equalTo" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="dedf-19de-b9f4-9a35" type="max" />
+      </constraints>
+    </entryLink>
+    <entryLink id="fca7-d598-8020-4719" name="Rampage" hidden="false" collective="false" import="true" targetId="59f1-4cd1-d4d1-c22c" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="3447-7a63-be70-ee54" value="0.0">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="3447-7a63-be70-ee54" type="max" />
+      </constraints>
+    </entryLink>
+    <entryLink id="877a-24f7-166f-e672" name="Defiance (JHP)" hidden="false" collective="false" import="true" targetId="257d-6831-5d29-75c2" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="equalTo" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="c84e-2937-7436-08fb" value="0.0">
+          <conditions>
+            <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="equalTo" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="c84e-2937-7436-08fb" type="max" />
+      </constraints>
+    </entryLink>
+    <entryLink id="3f55-3d0d-dbf5-4a82" name="Alliance" hidden="false" collective="false" import="true" targetId="7937-a65c-6026-af2d" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="fc9b-0bc9-129d-64ee" value="0.0">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="fc9b-0bc9-129d-64ee" type="max" />
+      </constraints>
+    </entryLink>
+    <entryLink id="5ac1-b763-1d5a-a43a" name="Unggoy Plasma Grenade Assault!" hidden="false" collective="false" import="true" targetId="7592-2d8b-cf06-e5a2" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="6ace-b6e6-aa38-56f6" value="0.0">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="6ace-b6e6-aa38-56f6" type="max" />
+      </constraints>
+    </entryLink>
+    <entryLink id="3e18-00ec-6b87-b0ad" name="Hand of Atriox" hidden="false" collective="false" import="true" targetId="eb89-2fed-de04-d865" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="56d9-f98b-d414-d7b2" value="0.0">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="56d9-f98b-d414-d7b2" type="max" />
+      </constraints>
+    </entryLink>
+    <entryLink id="d503-1529-156b-7dff" name="Bloodlust" hidden="false" collective="false" import="true" targetId="9d07-071b-5eb3-ef22" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
+          </conditions>
+        </modifier>
+        <modifier type="set" field="958b-6dbd-92ad-53f4" value="0.0">
+          <conditions>
+            <condition field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ef04-2bbe-9574-7b60" type="atLeast" />
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="-1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="958b-6dbd-92ad-53f4" type="max" />
+      </constraints>
+    </entryLink>
     <entryLink id="df4b-cd58-154d-3e96" name="Pack Brothers" hidden="false" collective="false" import="true" targetId="1c50-46f2-6789-0649" type="selectionEntry" />
     <entryLink id="84ee-1ca3-0cc4-d320" name="Extra Command Die (every round)" hidden="false" collective="false" import="true" targetId="702a-f5d7-702c-739b" type="selectionEntry" />
     <entryLink id="ff96-5059-a034-b2db" name="2 x Extra Single use Command Dice (one use Command Dice)" hidden="false" collective="false" import="true" targetId="aba7-4421-0838-73b7" type="selectionEntry" />
